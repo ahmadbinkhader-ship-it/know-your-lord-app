@@ -1,0 +1,54 @@
+{
+  "name": "know-your-lord-app",
+  "productName": "اعرف ربك الأعلى",
+  "version": "1.0.0",
+  "description": "تطبيق مجاني: آيات عظمة الله وقدرته — إعداد م. أحمد خضر عريقات — صدقة جارية عن روح الحاجة سليمة محمود عريقات",
+  "author": "أحمد خضر عريقات",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win appx nsis",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.uraiqat.knowyourlord",
+    "files": [
+      "main.js",
+      "links.js",
+      "app/**/*"
+    ],
+    "directories": {
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "appx",
+        "nsis"
+      ],
+      "icon": "build/icon.png",
+      "executableName": "KnowYourLord"
+    },
+    "appx": {
+      "identityName": "AboKhader.KnowYourLord",
+      "publisher": "CN=6F7DEFF2-4122-4064-9EA1-202916C5918B",
+      "publisherDisplayName": "Abo Khader",
+      "displayName": "اعرف ربك الأعلى",
+      "languages": [
+        "ar-JO",
+        "en-US"
+      ],
+      "backgroundColor": "#1d3f91",
+      "showNameOnTiles": true,
+      "applicationId": "KnowYourLord"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "artifactName": "KnowYourLord-${version}.${ext}"
+  }
+}
