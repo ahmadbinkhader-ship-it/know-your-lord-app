@@ -1,5 +1,8 @@
 name: Build Windows Store package
 on:
+  push:
+    branches: [main]
+    paths: ['index.html','data.js','fonts.css','fonts/**','icon-*.png','desktop/**','.github/workflows/windows-store.yml']
   workflow_dispatch:
     inputs:
       identity_name:

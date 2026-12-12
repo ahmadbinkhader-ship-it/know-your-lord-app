@@ -42,3 +42,11 @@ partner.microsoft.com/en-us/dashboard ← **Apps and games** ← **New product**
 ## 6. الإرسال
 عندما تصبح الأقسام الستة **Complete** اضغط أنت **Submit for certification**. المراجعة من ساعات إلى 3 أيام عمل.
 إن رُفض: افتح Certification report وأرسل لي نصه.
+
+## سجل هذا التطبيق
+- Product ID: يبدأ بـ 9NSWXBRBKD8 (MSIX or PWA app)
+- Package/Identity/Name: AboKhader.124347E32E7F5
+- Package/Identity/Publisher: CN=6F7DEFF2-4122-4064-9EA1-202916C5918B
+- PublisherDisplayName: Abo Khader
+- Package family name: AboKhader.124347E32E7F5_1mb65y18v25qj
+- البناء يبدأ تلقائياً عند أي تعديل على ملفات التطبيق في الفرع main. للتحديث: ارفع رقم "version" في desktop/package.json (1.0.1، 1.0.2…).
