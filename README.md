@@ -6,7 +6,7 @@
 **إعداد:** م. أحمد خضر عريقات
 
 - النسخة على الويب: `index.html` (تعمل من أي مجلد، كل الخطوط والبيانات محلية).
-- سياسة الخصوصية: [privacy.html](privacy.html)
+- سياسة الخصوصية: [privacy.html](privacy.html) — https://ahmadbinkhader-ship-it.github.io/know-your-lord-app/privacy.html
 - حزمة Microsoft Store تُبنى من `.github/workflows/windows-store.yml` (Actions ← Build Windows Store package).
 - دليل النشر خطوة بخطوة: [docs/PUBLISH-GUIDE-AR.md](docs/PUBLISH-GUIDE-AR.md)
 - نصوص صفحة المتجر واللقطات: مجلد `store/`
